@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Band list</h1>
+    <a href="{% url 'b_create' %}">Add new</a>
+
+    <ul>
+    {% for band in bands %}
+        <li><a href="{% url 'b_detail' band.id %}">{{ band.name }}</a></li>
+    {% endfor %}
+    </ul>
+{% endblock %}

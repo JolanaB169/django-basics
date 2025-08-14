@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+<h1>Add band page</h1>
+
+<form>
+  <input type="text" name="name" placeholder="name">
+  <input type="number" name="year" placeholder="year">
+    <label for="genre">Choose a genre:</label>
+        <select name="genre" id="genre">
+            <option value="-1">-----</option>
+            <option value="0">rock</option>
+            <option value="1">metal</option>
+            <option value="2">pop</option>
+            <option value="3">hip-hop</option>
+            <option value="4">electronic</option>
+            <option value="5">reggae</option>
+            <option value="6">other</option>
+
+        </select>
+
+
+<input type="submit" value="ulož">
+</form>
+
+{% endblock %}

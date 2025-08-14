@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Band {{ band.name }}</h1>
+
+   <h3>Year: {{ band.year }}</h3>
+   <h3>Style: {{ band.get_genre_display }}</h3>
+
+{% for a in albums %}
+    <h3><a href="{% url 'a_detail' a.id %}"> {{ a.title }}</a></h3>
+    {% endfor %}
+
+{% endblock %}
